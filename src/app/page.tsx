@@ -7,7 +7,7 @@ import FeatureCardTwo from '@/components/sections/feature/FeatureCardTwo';
 import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
-import { Lightbulb, HelpCircle, BarChart3, CloudLock, Clock, Star } from 'lucide-react';
+import { Lightbulb, HelpCircle, BarChart3, Clock, Star } from 'lucide-react';
 
 const assetMap = [
   { "id": "hero-bg", "url": "https://images.pexels.com/photos/34234336/pexels-photo-34234336.png?auto=compress&cs=tinysrgb&h=650&w=940", "alt": "Business team having a casual meeting on a rooftop terrace with a cityscape view." },
