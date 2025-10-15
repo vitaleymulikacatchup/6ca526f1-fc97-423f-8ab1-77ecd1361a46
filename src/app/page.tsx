@@ -7,6 +7,7 @@ import FeatureCardTwo from '@/components/sections/feature/FeatureCardTwo';
 import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import ContactSplit from '@/components/sections/contact/ContactSplit';
 import FooterLogoEmphasis from '@/components/sections/footer/FooterLogoEmphasis';
+import { Lightbulb, HelpCircle, BarChart3, CloudLock, Clock, Star } from 'lucide-react';
 
 const assetMap = [
   { "id": "hero-bg", "url": "https://images.pexels.com/photos/34234336/pexels-photo-34234336.png?auto=compress&cs=tinysrgb&h=650&w=940", "alt": "Business team having a casual meeting on a rooftop terrace with a cityscape view." },
@@ -42,8 +43,8 @@ export default function Home() {
         <div className="mx-auto px-4 md:px-6">
           <SplitAbout
             bulletPoints={[
-              { title: "Innovation", description: "We are committed to innovation and excellence.", icon: "Lightbulb" },
-              { title: "Support", description: "Our support team is here to help you 24/7.", icon: "HelpCircle" }
+              { title: "Innovation", description: "We are committed to innovation and excellence.", icon: Lightbulb },
+              { title: "Support", description: "Our support team is here to help you 24/7.", icon: HelpCircle }
             ]}
             imageSrc={assetMap.find(a => a.id === "feature-image")?.url}
           />
@@ -53,8 +54,8 @@ export default function Home() {
         <div className="mx-auto px-4 md:px-6">
           <FeatureCardTwo
             features={[
-              { title: "Advanced Analytics", description: "Gain insights into your data with our analytics tools.", icon: "BarChart3" },
-              { title: "Secure Cloud", description: "Your data is safe with our secure cloud infrastructure.", icon: "CloudLock" }
+              { title: "Advanced Analytics", description: "Gain insights into your data with our analytics tools.", icon: BarChart3 },
+              { title: "Secure Cloud", description: "Your data is safe with our secure cloud infrastructure.", icon: CloudLock }
             ]}
           />
         </div>
@@ -64,8 +65,8 @@ export default function Home() {
           <PricingCardOne
             title="Choose Your Plan"
             plans={[
-              { id: "basic", price: "$10/mo", subtitle: "Ideal for individuals", features: ["Access to basic features", "Email support"], badge: "Starter", badgeIcon: "Clock" },
-              { id: "pro", price: "$20/mo", subtitle: "Perfect for small teams", features: ["All basic features", "Priority support", "Advanced analytics"], badge: "Popular", badgeIcon: "Star" }
+              { id: "basic", price: "$10/mo", subtitle: "Ideal for individuals", features: ["Access to basic features", "Email support"], badge: "Starter", badgeIcon: Clock },
+              { id: "pro", price: "$20/mo", subtitle: "Perfect for small teams", features: ["All basic features", "Priority support", "Advanced analytics"], badge: "Popular", badgeIcon: Star }
             ]}
           />
         </div>
